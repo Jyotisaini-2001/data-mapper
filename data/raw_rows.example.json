@@ -1,0 +1,4 @@
+[
+  {"student_id": 101, "first_name": "  Mira ", "last_name": " Shah ", "phone": "+91 (98765) 43210", "email": "Mira@EXAMPLE.COM", "course_name": "Computer Science", "duration": "4 years", "dept_name": "Engineering"},
+  {"student_id": 102, "first_name": "Ravi", "last_name": null, "phone": "123", "email": "not-an-email", "course_name": null, "duration": null, "dept_name": "Engineering"}
+]
